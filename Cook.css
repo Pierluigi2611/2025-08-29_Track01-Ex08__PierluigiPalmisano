@@ -1,0 +1,28 @@
+.navbar{
+    position: fixed;
+    display: flex;
+    justify-content: flex-end;
+}
+.containerlink{
+    
+    display: flex;
+    margin-right: 3%;
+}
+.linknav{
+    
+    text-decoration: none;
+    padding: 1.5%; 
+}
+.containerlogo{
+    margin-left: 1%;
+
+}
+
+img{
+    max-width: 100%;
+}
+
+.row{
+    width: 100vw;
+    justify-items: center;
+}
